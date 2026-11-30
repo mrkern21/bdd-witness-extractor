@@ -1,9 +1,9 @@
 [submodule "external/cadical"]
 	path = external/cadical
-	url = https://github.com/arminbiere/cadical
-	ignore = dirty
-	
+	url = https://github.com/arminbiere/cadical.git
+	ignore = untracked
+
 [submodule "external/igraph"]
 	path = external/igraph
 	url = https://github.com/igraph/igraph.git
-	ignore = dirty
+	ignore = untracked

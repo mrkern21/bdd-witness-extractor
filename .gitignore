@@ -1,109 +1,69 @@
 # =========================
-# Build directories
+# Build output
 # =========================
 build/
-bin/
-out/
-dist/
-cmake-build-*/
-CMakeFiles/
-CMakeCache.txt
-compile_commands.json
-
-# =========================
-# Executables / binaries
-# =========================
-*.exe
-*.out
-*.app
-*.dll
+*.o
+*.a
 *.so
 *.dylib
+*.out
+compile_commands.json
+
+# Project binaries (built into the repository root)
+/bdd_witness_extractor
+/verify_witnesses
+/up_check
 
 # =========================
-# Object files
-# =========================
-*.o
-*.obj
-*.lo
-*.la
-*.al
-
-# =========================
-# Static / dynamic libs
-# =========================
-*.a
-*.lib
-
-# =========================
-# Debug / profiling
+# Debug / profiling / coverage
 # =========================
 *.dSYM/
 *.gcda
 *.gcno
 *.gcov
+*.prof
 gmon.out
+coverage/
 
 # =========================
-# IDE / Editor files
+# Extractor output (written next to the input file)
 # =========================
+*.destructive.cnf
+*.constructive.cnf
+*.destructive
+*.constructive
 
-# VSCode
+# Local benchmark instances
+test/benchmarks/*
+
+# =========================
+# Script results (scripts/*.py default output)
+# =========================
+/results.csv
+/cadical_results.csv
+/up_check_results.csv
+__pycache__/
+*.pyc
+
+# =========================
+# IDE / editor files
+# =========================
 .vscode/
-
-# CLion / IntelliJ
 .idea/
-
-# Visual Studio
-*.vcxproj*
-*.sln
-*.user
-*.opensdf
-*.sdf
-*.ipch/
-
-# Vim / Emacs
 *.swp
 *~
 .#*
 
 # =========================
-# OS-specific files
+# OS files
 # =========================
 .DS_Store
 Thumbs.db
 
 # =========================
-# Logs
+# Logs / temporary files
 # =========================
 *.log
-
-# =========================
-# External dependencies
-# =========================
-
-# =========================
-# Temporary / cache
-# =========================
 .cache/
 .tmp/
 temp/
-
-# =========================
-# Coverage / testing
-# =========================
-coverage/
-*.prof
-
-bdd_witness_extractor
-verify_witnesses
-up_check
-
-external/igraph-install
-
-test/*.destructive
-test/*.constructive
-test/*.constructive.cnf
-test/*.destructive.cnf
-test/*.cnf
-test/benchmarks/*
